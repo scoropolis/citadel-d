@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citadel:D — 3D Cyberpunk RTS Tower Defense for Mac | Skygarden</title>
+  <meta name="description" content="Command mechs, siege tanks, Tesla coils &amp; superweapons in a neon 3D metropolis — or drop straight into First-Person Cockpit mode to defend the Citadel." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0d1424;
+      --border: #17304d;
+      --cyan: #00e1ff;
+      --magenta: #ff2e97;
+      --gold: #ffbe3b;
+      --text: #e6f3ff;
+      --muted: #8ea6c2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% -10%, #102542 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(7, 11, 20, 0.85);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 1.1rem;
+      color: #fff;
+    }
+    .brand span { color: var(--cyan); }
+    .nav-links { display: flex; gap: 22px; font-size: 0.95rem; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 56px 24px; }
+    .hero { text-align: center; padding-bottom: 40px; }
+    .badge {
+      display: inline-block;
+      border: 1px solid rgba(0, 225, 255, 0.45);
+      background: rgba(0, 225, 255, 0.08);
+      color: var(--cyan);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    h1 span { color: var(--cyan); }
+    .tagline {
+      max-width: 700px;
+      margin: 0 auto 28px;
+      font-size: 1.15rem;
+      color: var(--muted);
+    }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: 1px solid var(--cyan);
+      background: linear-gradient(135deg, #00b8d9, #0077ff);
+      color: #fff;
+    }
+    .btn:hover { text-decoration: none; filter: brightness(1.1); }
+    .btn-secondary {
+      background: var(--panel);
+      border-color: var(--border);
+      color: var(--text);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin: 36px 0 56px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid rgba(0, 225, 255, 0.3);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+      display: block;
+    }
+    .gallery-sub {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 18px;
+      letter-spacing: 0.03em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 56px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h3 { color: var(--cyan); font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer .links { margin-bottom: 10px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">CITADEL<span>:D</span></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">Available for macOS &middot; Apple Silicon &amp; Intel</div>
+      <h1>CITADEL<span>:D</span></h1>
+      <p class="tagline">
+        3D Cyberpunk RTS + First-Person Cockpit Tower Defense. Build a neon fortress, command squads of mechs and siege tanks, unleash superweapons, or drop straight into the cockpit to hold the line yourself.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="support.html">Controls &amp; Support</a>
+        <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <img src="assets/01_CitadelD_Endless_Combat.jpg" alt="Citadel:D Endless Wave Combat" />
+      <div class="gallery-sub">
+        <img src="assets/02_CitadelD_Tactical_City.jpg" alt="Citadel:D Three-Lane Neon Metropolis" />
+        <img src="assets/03_CitadelD_Fortress_Deck.jpg" alt="Citadel:D Command Deck Fortifications" />
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Key Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>RTS + Cockpit Combat</h3>
+          <p>Direct defenses from a free-orbit tactical camera with instant saved camera views, or press [E] to jump into First-Person Cockpit mode on any mech or turret.</p>
+        </div>
+        <div class="card">
+          <h3>Cyberpunk Arsenal</h3>
+          <p>Deploy Autocannons, Missile Towers, Flak AA, Flamethrowers, Cryo Cannons, EMP Bunkers, Railgun Snipers, Heavy Artillery, and chain-lightning Tesla Coils.</p>
+        </div>
+        <div class="card">
+          <h3>Fortifications &amp; Superweapons</h3>
+          <p>Lock down three highway lanes with Barricades, Shield Barriers, Electric Gates, Science Lab Force Field Bubbles, Tactical Nukes, and the Citadel Sonic Wave.</p>
+        </div>
+        <div class="card">
+          <h3>Built for Mac</h3>
+          <p>Universal binary for Apple Silicon (M1&ndash;M4) and Intel Macs. Completely offline single-player with zero ads, subscriptions, or data collection.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="links">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:skygarden.apps@gmail.com">skygarden.apps@gmail.com</a>
+    </div>
+    <div>&copy; 2026 Skygarden. All rights reserved.</div>
+  </footer>
+</body>
+</html>

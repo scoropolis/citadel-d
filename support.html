@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Citadel:D | Skygarden</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0d1424;
+      --border: #17304d;
+      --cyan: #00e1ff;
+      --text: #e6f3ff;
+      --muted: #8ea6c2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(7, 11, 20, 0.9);
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand { font-weight: 800; letter-spacing: 0.08em; color: #fff; }
+    .brand span { color: var(--cyan); }
+    .nav-links { display: flex; gap: 22px; font-size: 0.95rem; }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
+    h1 { font-size: 2.1rem; margin-bottom: 10px; }
+    .lead { color: var(--muted); margin-bottom: 32px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 { color: var(--cyan); font-size: 1.15rem; margin-bottom: 12px; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">CITADEL<span>:D</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1>Citadel:D Support</h1>
+    <p class="lead">Need help with Citadel:D on macOS, or want to report a bug or suggest a feature? Reach out anytime.</p>
+
+    <div class="card">
+      <h2>Contact Skygarden</h2>
+      <p>Email: <a href="mailto:skygarden.apps@gmail.com">skygarden.apps@gmail.com</a></p>
+      <p style="color: var(--muted); margin-top: 8px;">When reporting an issue, please include your Mac model, macOS version, and what wave or action triggered the problem.</p>
+    </div>
+
+    <div class="card">
+      <h2>Controls Quick Reference</h2>
+      <ul>
+        <li><strong>Build &amp; Upgrade:</strong> Click <strong>SHOP</strong> (bottom-right) to place turrets, barricades, gates, mechs, and support buildings. Click any placed unit to upgrade or sell.</li>
+        <li><strong>First-Person Cockpit:</strong> Select any friendly mech or turret and press <strong>E</strong> (or click <strong>COCKPIT</strong>) to take direct manual control.</li>
+        <li><strong>Squad Selection:</strong> Hold <strong>Shift + Click</strong> or <strong>Shift + Drag</strong> to select multiple mobile units.</li>
+        <li><strong>Camera:</strong> Use <strong>WASD</strong> or Arrow keys to pan, scroll wheel to zoom, and <strong>SET VIEW + 1&ndash;4</strong> to save and jump to custom camera angles.</li>
+        <li><strong>Placement Rotation:</strong> Press <strong>R</strong> to rotate Barricades and Electric Gates 90&deg; before placing.</li>
+        <li><strong>Enemy Intel:</strong> Click any enemy unit to inspect its live health, stats, and weapon loadout.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>System Requirements</h2>
+      <ul>
+        <li><strong>OS:</strong> macOS 12.0 or later</li>
+        <li><strong>Hardware:</strong> Universal app — native support for Apple Silicon (M1, M2, M3, M4) and Intel Macs</li>
+        <li><strong>Internet:</strong> Not required — 100% playable offline</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 Skygarden &middot; <a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>
